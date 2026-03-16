@@ -229,12 +229,12 @@ sap.ui.define([
       const sRuleKey = this._mcb("idGenRuleTypeMCB", "selRuleType")?.getSelectedKeys()?.[0] || "";
 
       if (sItemKey === "PRO" && sRuleKey === "AV") {
-        await this._ensureDialog("_pAddDialog", "sfmpcf.mainapp.view.FilterAddDialog");
+        await this._ensureDialog("_pAddDialog", "mdi.mdi.view.FilterAddDialog");
         (await this._pAddDialog)?.open();
         return;
       }
       if (["PRO", "REC", "SUP", "ES"].includes(sItemKey) && sRuleKey === "IN") {
-        await this._ensureDialog("_pAddDialog2", "sfmpcf.mainapp.view.FilterAdd2Dialog");
+        await this._ensureDialog("_pAddDialog2", "mdi.mdi.view.FilterAdd2Dialog");
         (await this._pAddDialog2)?.open();
         return;
       }
@@ -394,7 +394,7 @@ sap.ui.define([
         this.byId("inpValue")?.setSelectedKey(this._mapValueKey(oRow.Value));
         this.byId("selUoM")?.setSelectedKey(oRow.UoM === this._i18n("UOM_NOT_APPLICABLE") ? "NA" : oRow.UoM);
 
-        await this._ensureDialog("_pAddDialog", "sfmpcf.mainapp.view.FilterAddDialog");
+        await this._ensureDialog("_pAddDialog", "mdi.mdi.view.FilterAddDialog");
         const oDialog = await this._pAddDialog;
         oDialog.setTitle(this._i18n("FILTER_EDIT_TITLE"));
         oDialog.getBeginButton()?.setText(this._i18n("BTN_UPDATE"));
@@ -409,7 +409,7 @@ sap.ui.define([
           this.byId("selUoM2")?.setSelectedKey(oRow.UoM === this._i18n("UOM_NOT_APPLICABLE") ? "NA" : oRow.UoM);
         }.bind(this), 0);
 
-        await this._ensureDialog("_pAddDialog2", "sfmpcf.mainapp.view.FilterAdd2Dialog");
+        await this._ensureDialog("_pAddDialog2", "mdi.mdi.view.FilterAdd2Dialog");
         const oDialog2 = await this._pAddDialog2;
         oDialog2.setTitle(this._i18n("FILTER_EDIT_TITLE"));
         oDialog2.getBeginButton()?.setText(this._i18n("BTN_UPDATE"));
@@ -439,7 +439,7 @@ sap.ui.define([
       const sRuleKey = this._mcb("idGenRuleTypeMCB", "selRuleType")?.getSelectedKeys()?.[0] || "";
 
       if (sItemKey === "PRO" && sRuleKey === "AV") {
-        await this._ensureDialog("_pAdjLogicDialog", "sfmpcf.mainapp.view.AddAdjLogicDialog");
+        await this._ensureDialog("_pAdjLogicDialog", "mdi.mdi.view.AddAdjLogicDialog");
         const oDialog = await this._pAdjLogicDialog;
         oDialog.setTitle(this._i18n("ADJ_DEFINE_TITLE"));
         oDialog.getBeginButton()?.setText(this._i18n("BTN_ADD"));
@@ -447,7 +447,7 @@ sap.ui.define([
         return;
       }
       if (["PRO", "REC", "SUP", "ES"].includes(sItemKey) && sRuleKey === "IN") {
-        await this._ensureDialog("_pAdjLogicDialog2", "sfmpcf.mainapp.view.AddAdjLogic2Dialog");
+        await this._ensureDialog("_pAdjLogicDialog2", "mdi.mdi.view.AddAdjLogic2Dialog");
         const oDialog2 = await this._pAdjLogicDialog2;
         oDialog2.setTitle(this._i18n("ADJ_DEFINE_TITLE"));
         oDialog2.getBeginButton()?.setText(this._i18n("BTN_ADD"));
@@ -536,7 +536,7 @@ sap.ui.define([
         this.byId("selLogicValue")?.setSelectedKey(this._mapValueKey(oRow.Value));
         this.byId("selLogicUoM")?.setSelectedKey(oRow.UoM === this._i18n("UOM_NOT_APPLICABLE") ? "NA" : oRow.UoM);
 
-        await this._ensureDialog("_pAdjLogicDialog", "sfmpcf.mainapp.view.AddAdjLogicDialog");
+        await this._ensureDialog("_pAdjLogicDialog", "mdi.mdi.view.AddAdjLogicDialog");
         const oDialog = await this._pAdjLogicDialog;
         oDialog.setTitle(this._i18n("ADJ_EDIT_TITLE"));
         oDialog.getBeginButton()?.setText(this._i18n("BTN_UPDATE"));
@@ -546,7 +546,7 @@ sap.ui.define([
         this.byId("InpVal")?.setValue(oRow.Value);
         this.byId("selLogicUoM2")?.setSelectedKey(oRow.UoM === this._i18n("UOM_NOT_APPLICABLE") ? "NA" : oRow.UoM);
 
-        await this._ensureDialog("_pAdjLogicDialog2", "sfmpcf.mainapp.view.AddAdjLogic2Dialog");
+        await this._ensureDialog("_pAdjLogicDialog2", "mdi.mdi.view.AddAdjLogic2Dialog");
         const oDialog2 = await this._pAdjLogicDialog2;
         oDialog2.setTitle(this._i18n("ADJ_EDIT_TITLE"));
         oDialog2.getBeginButton()?.setText(this._i18n("BTN_UPDATE"));
